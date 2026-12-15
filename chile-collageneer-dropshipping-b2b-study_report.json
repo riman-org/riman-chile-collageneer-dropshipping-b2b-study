@@ -862,5 +862,9 @@
       ],
       "conclusion": "L'étude confirme que, bien que RIMAN Skincare offre une proposition de valeur convaincante grâce à une science simplifiée et des structures de marges favorables, son succès au Chili dépend de la surmontation des déficits de confiance concernant la conformité réglementaire et la preuve d'efficacité. Le NPS négatif (-15,5) signale un besoin urgent d'améliorer l'infrastructure de soutien B2B, notamment le contenu éducatif co-brandé et la logistique flexible. En abordant l'anxiété élevée autour de la rétention client et des flux de trésorerie, RIMAN peut transformer le modèle sans stock d'une entreprise risquée en un moteur de croissance évolutif dirigé par les planificateurs. L'accent stratégique doit passer de messages centrés sur le produit à des modèles de partenariat activés par les services qui autonomisent les planificateurs indépendants avec une crédibilité clinique et une certitude opérationnelle."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
